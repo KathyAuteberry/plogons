@@ -3,7 +3,7 @@
     "Author": "Kathy Auteberry (fork of AnoMech by Anomek)",
     "Name": "FluffySim",
     "InternalName": "FluffySim",
-    "AssemblyVersion": "3.4.11.0",
+    "AssemblyVersion": "3.5.0.0",
     "MinimumDalamudVersion": "15.0.3.5",
     "Description": "Practice FFXIV Ultimate mechanics inside the game, solo with seven simulated party members or together in multiplayer. Covers Dragonsong's Reprise (Elemental) and Futures Rewritten (Mana), plus The Epic of Alexander (Mana), The Omega Protocol P1\u2013P4 (Elemental) and Dancing Mad (Mana) in beta, and The Weapon's Refrain (Elemental) and the criterion dungeon Another Aloalo Island (game8) in alpha, with God Mode, Pause and Restart for repeated attempts. Based on AnoMech by Anomek and contributors.",
     "ApplicableVersion": "any",
@@ -26,12 +26,12 @@
     "IconUrl": "https://raw.githubusercontent.com/KathyAuteberry/FluffySim/master/images/icon.png",
     "Punchline": "Ultimate practice for DSR, FRU, TEA, TOP, UWU and Dancing Mad, solo or multiplayer.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/KathyAuteberry/FluffySim/releases/download/v3.4.11.0/FluffySim-3.4.11.0.zip",
-    "DownloadLinkUpdate": "https://github.com/KathyAuteberry/FluffySim/releases/download/v3.4.11.0/FluffySim-3.4.11.0.zip",
-    "DownloadLinkTesting": "https://github.com/KathyAuteberry/FluffySim/releases/download/v3.4.11.0/FluffySim-3.4.11.0.zip",
+    "DownloadLinkInstall": "https://github.com/KathyAuteberry/FluffySim/releases/download/v3.5.0.0/FluffySim-3.5.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/KathyAuteberry/FluffySim/releases/download/v3.5.0.0/FluffySim-3.5.0.0.zip",
+    "DownloadLinkTesting": "https://github.com/KathyAuteberry/FluffySim/releases/download/v3.5.0.0/FluffySim-3.5.0.0.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "Added\n- Time to walk in before the fight starts: Limit Cut and the four DSR P2 scenarios (Strength of the Ward 1 and 2, Sanctity of the Ward 1 and 2) now give you three seconds before anything happens, so you can reach your opening spot.\n\nChanged\n- Limit Cut timed to retail: Limit Cut now follows our first retail pull that reached it.\n- Limit Cut Thunder III asks for realistic mitigation: Its first hit now passes on Rampart and two short mitigations instead of needing a 40% cooldown on top.\n\nKnown issues\n- P3 is still an alpha."
+    "Changelog": "Added\n- The Weapon's Refrain (Ultimate), Elemental alpha: A new FluffySim Native UWU duty follows Tuufless's translation of the Elemental guide, from the opening to Ultimate Suppression: Friction (from the pull, through Spiny Plume), Midruda and Waking Garuda; the Ifrit Dash intermission; Ifrit from Infernal Nails through both Crimson Cyclones, so the second Cyclone follows the nails you saw; Waking Titan and Woken Titan (through Mario Kart); then Ultimate Predation and Ultimate Suppression.\n- Another Aloalo Island (normal), game8 alpha: The first criterion dungeon, played as a four-player light party with three bots.\n- Light party seats: Four-player duties seat a tank, a healer and two DPS (T, H, D1, D2); you take the seat for your job, and JESUS TAKE THE WHEEL works with the light party too, showing only the four bots in the party list.\n\nChanged\n- JESUS TAKE THE WHEEL in every scenario: Every scenario with a strategy for the bots can now be watched, not only the validated ones.\n- Upstream duties are labelled: Upstream's Dancing Mad, The Omega Protocol and Futures Rewritten are listed with \"(upstream)\", like The Weapon's Refrain, so they can't be mistaken for the FluffySim Native ones.\n- Scrollable duty list: When the duties don't fit, the list scrolls instead of stretching the main window to its full length.\n- Japanese seat names: Seats are now labelled MT, ST, H1, H2 and D1\u2013D4, as on Japanese Data Centres, instead of OT, M1, M2, R1 and R2.\n- DSR P3\u2013P7 verified: Our first retail recordings of DSR P3\u2013P7 (18 pulls, through Morn Afah's Edge) confirmed the boss timings, debuffs, cast positions and hit sizes in all five phases, so they are now marked verified.\n- Dancing Mad P3 Elements and Limit Cut are playable: Only Black Hole remains an alpha.\n\nFixed\n- Time of day: A duty with a fixed time of day in the game now shows it, as a real zone-in does.\n- UWU arena between scenarios: Starting a Garuda, Ifrit or Titan scenario after an Ultima one restores the duty's starting arena instead of keeping Ultima's floor, and an Ultima scenario after Titan no longer keeps his shrunken arena's edge.\n\nKnown issues\n- UWU and Aloalo are alphas and nobody has played them in game yet.\n- UWU and Aloalo don't support multiplayer yet.\n- Not yet included: UWU's intermissions after Titan, Ultimate Annihilation and Primal Roulette, and Statice's Beguiling Glitter with the last Trick Reload.\n- The DSR timing changes above are not yet checked in game."
   },
   {
     "Author": "Kathy Auteberry (fork of EchoXIV by ssalazar217)",
