@@ -3,7 +3,7 @@
     "Author": "Kathy Auteberry (fork of AnoMech by Anomek)",
     "Name": "FluffySim",
     "InternalName": "FluffySim",
-    "AssemblyVersion": "3.5.1.0",
+    "AssemblyVersion": "3.5.2.0",
     "MinimumDalamudVersion": "15.0.3.5",
     "Description": "Practice FFXIV Ultimate mechanics inside the game, solo with seven simulated party members or together in multiplayer. Covers Dragonsong's Reprise (Elemental) and Futures Rewritten (Mana), plus The Epic of Alexander (Mana), The Omega Protocol P1\u2013P4 (Elemental) and Dancing Mad (Mana) in beta, and The Weapon's Refrain (Elemental) and the criterion dungeon Another Aloalo Island (game8) in alpha, with God Mode, Pause and Restart for repeated attempts. Based on AnoMech by Anomek and contributors.",
     "ApplicableVersion": "any",
@@ -26,12 +26,12 @@
     "IconUrl": "https://raw.githubusercontent.com/KathyAuteberry/FluffySim/master/images/icon.png",
     "Punchline": "Ultimate practice for DSR, FRU, TEA, TOP, UWU and Dancing Mad, solo or multiplayer.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/KathyAuteberry/FluffySim/releases/download/v3.5.1.0/FluffySim-3.5.1.0.zip",
-    "DownloadLinkUpdate": "https://github.com/KathyAuteberry/FluffySim/releases/download/v3.5.1.0/FluffySim-3.5.1.0.zip",
-    "DownloadLinkTesting": "https://github.com/KathyAuteberry/FluffySim/releases/download/v3.5.1.0/FluffySim-3.5.1.0.zip",
+    "DownloadLinkInstall": "https://github.com/KathyAuteberry/FluffySim/releases/download/v3.5.2.0/FluffySim-3.5.2.0.zip",
+    "DownloadLinkUpdate": "https://github.com/KathyAuteberry/FluffySim/releases/download/v3.5.2.0/FluffySim-3.5.2.0.zip",
+    "DownloadLinkTesting": "https://github.com/KathyAuteberry/FluffySim/releases/download/v3.5.2.0/FluffySim-3.5.2.0.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "Changed\n- Dancing Mad P1\u2013P3 checked against a retail clear: Every boss cast from Graven Image 1 to Black Hole's Stomp-a-Mole now matches a retail clear within a third of a second, including the parts of Limit Cut and Black Hole that still used upstream's timings.\n\nFixed\n- Chaos stays put in Black Hole: As in retail, Chaos now holds the centre of the arena for the whole of Black Hole and only turns to face its tank, instead of being dragged across the arena by the Chaos tank on every dodge.\n\nKnown issues\n- Where the bots put Exdeath for Limit Cut's Thunder III is still our own extrapolation; retail parties carry it to the east side."
+    "Changelog": "Added\n- Futures Rewritten, Elemental strategies: Fall of Faith, Diamond Dust, Mirror, Mirror, Light Rampant, Ultimate Relativity, Apocalypse and Darklit Dragonsong now offer the Elemental party finder strategy (Kanabin, Evansith) beside Mana's.\n- Dancing Mad P4 and P5, Mana alpha: Kefka Says, Ultima Repeater, Flood, Maddening Orchestra, Celestriad and Exaflares are now FluffySim Native scenarios timed to a retail clear.\n- Dancing Mad P5 Forsaken Null: Practise the black-hole dodge before the enrage.\n- UWU Ultimate Annihilation, Elemental alpha: Built from seven retail pulls.\n- DSR P7, one Edge at a time: Exaflare's, Akh Morn's, Gigaflare's and Morn Afah's Edge each have their own entry.\n- TEA mechanics in the scenario list: Alexander Prime is split into Inception and Wormhole; Perfect Alexander adds Fate Calibration \u03b1, Fate Calibration \u03b2 and Exatrines.\n\nChanged\n- One format for strategy names: Every strategy reads data centre \u2013 author or strategy (details).\n- Full Phase: The run through a whole last phase is now always called Full Phase and comes first in its phase.\n- Dancing Mad waymarks: The Yan Flash preset now uses the 13.5 y markers.\n- Main window: A scenario is always selected, and the window can no longer shrink until the scenario list is unusable.\n\nFixed\n- Dancing Mad P3 Black Hole: After the first tether, its holder takes the black hole right beside them instead of running across the arena.\n- DSR P7 tanks: After Exaflare's Edge the tank bots run around the side, so Trinity no longer hits the player baiting in the middle.\n- TEA Wormhole music: Two layers of the track no longer play at once.\n\nKnown issues\n- Dancing Mad P4 and P5 and most of the FRU Elemental P3 and P4 bots have had little or no testing in game.\n- In Forsaken Null, the size of the black holes and how many players the stack needs are estimates.\n- In UWU Ultimate Annihilation, a main tank who doesn't Provoke Ultima dies; we don't know that retail does this, and the off tank's Shirk doesn't count as a swap.\n- Which layer of the TEA Wormhole music retail plays there is unconfirmed."
   },
   {
     "Author": "Kathy Auteberry (fork of EchoXIV by ssalazar217)",
