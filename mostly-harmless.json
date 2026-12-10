@@ -3,7 +3,7 @@
     "Author": "Kathy Auteberry (fork of AnoMech by Anomek)",
     "Name": "FluffySim",
     "InternalName": "FluffySim",
-    "AssemblyVersion": "4.0.4.0",
+    "AssemblyVersion": "4.0.5.0",
     "MinimumDalamudVersion": "15.0.3.5",
     "Description": "Practice FFXIV Ultimate mechanics inside the game, solo with seven simulated party members or together in multiplayer. Covers Dragonsong's Reprise (Elemental) and Futures Rewritten (Mana), plus The Epic of Alexander (Mana), The Omega Protocol P1\u2013P4 (Elemental) and Dancing Mad (Mana) in beta, and The Weapon's Refrain (Elemental) and the criterion dungeon Another Aloalo Island (game8) in alpha, with God Mode, Pause and Restart for repeated attempts. Based on AnoMech by Anomek and contributors.",
     "ApplicableVersion": "any",
@@ -26,12 +26,12 @@
     "IconUrl": "https://raw.githubusercontent.com/KathyAuteberry/FluffySim/master/images/icon.png",
     "Punchline": "Ultimate practice for DSR, FRU, TEA, TOP, UWU and Dancing Mad, solo or multiplayer.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/KathyAuteberry/FluffySim/releases/download/v4.0.4.0/FluffySim-4.0.4.0.zip",
-    "DownloadLinkUpdate": "https://github.com/KathyAuteberry/FluffySim/releases/download/v4.0.4.0/FluffySim-4.0.4.0.zip",
-    "DownloadLinkTesting": "https://github.com/KathyAuteberry/FluffySim/releases/download/v4.0.4.0/FluffySim-4.0.4.0.zip",
+    "DownloadLinkInstall": "https://github.com/KathyAuteberry/FluffySim/releases/download/v4.0.5.0/FluffySim-4.0.5.0.zip",
+    "DownloadLinkUpdate": "https://github.com/KathyAuteberry/FluffySim/releases/download/v4.0.5.0/FluffySim-4.0.5.0.zip",
+    "DownloadLinkTesting": "https://github.com/KathyAuteberry/FluffySim/releases/download/v4.0.5.0/FluffySim-4.0.5.0.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "Added\n- Upstream AnoMech 0.5.2.0: New upstream scenarios: DSR P3 Nidhogg (NA \u2013 Westhogg, EU \u2013 Easthogg), TEA Limit Cut (NA \u2013 1256) and Wormhole (NA \u2013 NAUR), and UWU Titan Gaols (NA \u2013 Zeal (The Balance)) and Ultimate Annihilation (NA \u2013 NAUR).\n- Run status in the collapsed title bar: While the main window is collapsed, the title bar shows how the run is going, so you can see it without expanding the window.\n- Run results: When a run ends, the main window says whether you cleared it, cleared it with mistakes, failed or stopped it, and a tooltip lists what went wrong.\n\nChanged\n- Main window: The window has a fixed size and scrolls when the content does not fit.\n- FRU waymarks follow the strategy: Picking an Elemental strategy places the Elemental waymarks (1 NW, 2 NE, 3 SE, 4 SW); Mana keeps its own.\n- Another Aloalo Island follows plain game8: Fluke Gale, Fluke Typhoon, Symmetric Surge and Dartboard now follow game8 rather than the replay contributor's static.\n\nFixed\n- FRU Crystallize Time, red Ice with nobody north: The lone red Ice waits just north of her waymark, presses Sprint early and runs north as soon as the dragon cleanses her, instead of setting off early.\n- FRU Crystallize Time, the Fragment of Fate's hitbox: The Fragment now has a hitbox of about 3.5 yalms, measured from retail hits, so an attack that only clips its edge breaks it.\n- FRU Crystallize Time Learn Mode: The run pauses for your debuffs only, not again for Return.\n- UWU Garuda: Midruda and Waking Garuda start with the three Aetherially Charged stacks Friction gives her.\n\nKnown issues\n- The run results, the new title-bar status and the Crystallize Time red Ice route have not been tested in game.\n- Some Aloalo positions still differ from game8 and wait for an in-game check: Trick Reload, the balloon Trapshooting spread, the Spatial Tactics two-stack and Pinwheel's chain side."
+    "Changelog": "Added\n- Upstream AnoMech 0.5.3.0: New upstream scenarios: DSR P5 Wrath of the Heavens (NA \u2013 Standard) and Death of the Heavens (NA \u2013 NAUR), P6 Wroth Flames (NA \u2013 Automarker) and P7 Exaflare's Edge (NA \u2013 Standard), under the \"(upstream)\" duty.\n- UCoB Nael's quotes in Learn Mode: The run pauses on each of Nael's quotes in Lines 1\u20133 and explains which word names which attack, in the order they come.\n\nChanged\n- UWU Woken Titan: The off tank stacks with the party for both sets of Weight of the Land, as in Tuufless's guide, instead of standing apart in front of Titan.\n- UWU Ultimate Annihilation: The main tank starts on Ultima.\n\nFixed\n- UWU scenarios stopping at the start: In 4.0.4.0, most native UWU scenarios, including Woken Titan and every Ultima scenario, stopped as soon as they started: the arena did not load, bots wandered and no attacks came out."
   },
   {
     "Author": "Kathy Auteberry (fork of EchoXIV by ssalazar217)",
