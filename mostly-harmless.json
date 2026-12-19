@@ -3,7 +3,7 @@
     "Author": "Kathy Auteberry (fork of AnoMech by Anomek)",
     "Name": "FluffySim",
     "InternalName": "FluffySim",
-    "AssemblyVersion": "4.0.5.0",
+    "AssemblyVersion": "4.0.6.0",
     "MinimumDalamudVersion": "15.0.3.5",
     "Description": "Practice FFXIV Ultimate mechanics inside the game, solo with seven simulated party members or together in multiplayer. Covers Dragonsong's Reprise (Elemental) and Futures Rewritten (Mana), plus The Epic of Alexander (Mana), The Omega Protocol P1\u2013P4 (Elemental) and Dancing Mad (Mana) in beta, and The Weapon's Refrain (Elemental) and the criterion dungeon Another Aloalo Island (game8) in alpha, with God Mode, Pause and Restart for repeated attempts. Based on AnoMech by Anomek and contributors.",
     "ApplicableVersion": "any",
@@ -26,12 +26,12 @@
     "IconUrl": "https://raw.githubusercontent.com/KathyAuteberry/FluffySim/master/images/icon.png",
     "Punchline": "Ultimate practice for DSR, FRU, TEA, TOP, UWU and Dancing Mad, solo or multiplayer.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/KathyAuteberry/FluffySim/releases/download/v4.0.5.0/FluffySim-4.0.5.0.zip",
-    "DownloadLinkUpdate": "https://github.com/KathyAuteberry/FluffySim/releases/download/v4.0.5.0/FluffySim-4.0.5.0.zip",
-    "DownloadLinkTesting": "https://github.com/KathyAuteberry/FluffySim/releases/download/v4.0.5.0/FluffySim-4.0.5.0.zip",
+    "DownloadLinkInstall": "https://github.com/KathyAuteberry/FluffySim/releases/download/v4.0.6.0/FluffySim-4.0.6.0.zip",
+    "DownloadLinkUpdate": "https://github.com/KathyAuteberry/FluffySim/releases/download/v4.0.6.0/FluffySim-4.0.6.0.zip",
+    "DownloadLinkTesting": "https://github.com/KathyAuteberry/FluffySim/releases/download/v4.0.6.0/FluffySim-4.0.6.0.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "Added\n- Upstream AnoMech 0.5.3.0: New upstream scenarios: DSR P5 Wrath of the Heavens (NA \u2013 Standard) and Death of the Heavens (NA \u2013 NAUR), P6 Wroth Flames (NA \u2013 Automarker) and P7 Exaflare's Edge (NA \u2013 Standard), under the \"(upstream)\" duty.\n- UCoB Nael's quotes in Learn Mode: The run pauses on each of Nael's quotes in Lines 1\u20133 and explains which word names which attack, in the order they come.\n\nChanged\n- UWU Woken Titan: The off tank stacks with the party for both sets of Weight of the Land, as in Tuufless's guide, instead of standing apart in front of Titan.\n- UWU Ultimate Annihilation: The main tank starts on Ultima.\n\nFixed\n- UWU scenarios stopping at the start: In 4.0.4.0, most native UWU scenarios, including Woken Titan and every Ultima scenario, stopped as soon as they started: the arena did not load, bots wandered and no attacks came out."
+    "Changelog": "Added\n- UCoB P4 Adds: A new \"P4 Adds \u203a Full Phase\" runs both rotations of Twintania and Nael with Tuufless's Elemental strategy: Liquid Hell, Hatches and Twisters, Nael's four P4 lines (in Learn Mode too), Megaflare and the tank swap.\n- UCoB Tenstrike Trio and Grand Octet: Both are back, rebuilt from new recordings of the real fight.\n\nChanged\n- UCoB Fellruin Trio: The three bosses can take any of the Neurolinks, and Nael and Twintania leave when they do in the real fight.\n- Head markers are the game's own: Every native scenario, including the FRU Crystallize Time numbers, now places the game's party signs instead of drawn markers, so they follow the character's head like in the real fight.\n- DMU Thunder III plan: The Thunder III plan in the Black Hole and Limit Cut settings fits inside the main window.\n\nFixed\n- UWU Ultimate Annihilation as the first run: Started straight after entering from the inn, Annihilation showed no arena floor and looked as if the bosses did nothing; it only worked after another Ultima scenario had run."
   },
   {
     "Author": "Kathy Auteberry (fork of EchoXIV by ssalazar217)",
